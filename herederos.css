@@ -1,0 +1,12 @@
+div{
+    font-weight: 900;
+    text-align: center;
+}
+.top {
+    position: relative; 
+    top: 20px; 
+    
+}
+.left{
+    left: 100px;
+}
